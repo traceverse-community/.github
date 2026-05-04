@@ -63,6 +63,10 @@ The script calls our public food-delivery MCP server on Hugging Face, every LLM 
 
 Each Space has an `agents.md` at its root with full tool signatures, example client code (vanilla MCP, smolagents, LangGraph + langchain-mcp-adapters), seeded test data, and gotchas.
 
+### Cross-domain SmolTrace datasets
+
+For evaluation across other domains (general / ops & infra / industry-specific — 41 datasets total), see the **[TraceMind-AI Collection](https://huggingface.co/collections/kshitijthakkar/tracemind-ai)**. Same SmolTrace format as ours.
+
 ---
 
 ## Powered by
